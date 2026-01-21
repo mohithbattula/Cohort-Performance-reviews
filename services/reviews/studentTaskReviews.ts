@@ -12,6 +12,7 @@ export interface TaskReview {
     reviewer_role: 'executive' | 'manager';
     created_at: string;
     updated_at: string;
+    soft_skill_traits?: Record<string, number>;
 }
 
 export type TaskReviewPayload = Omit<TaskReview, 'id' | 'created_at' | 'updated_at'>;
