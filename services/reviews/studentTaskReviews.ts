@@ -6,6 +6,7 @@ export interface TaskReview {
     task_id: number;
     score: number;
     soft_skills_score?: number;
+    development_skills_score?: number;
     review: string;
     improvements: string;
     reviewer_id: string;
@@ -13,6 +14,7 @@ export interface TaskReview {
     created_at: string;
     updated_at: string;
     soft_skill_traits?: Record<string, number>;
+    development_skill_traits?: Record<string, number>;
 }
 
 export type TaskReviewPayload = Omit<TaskReview, 'id' | 'created_at' | 'updated_at'>;
